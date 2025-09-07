@@ -1,0 +1,14 @@
+c:\Users\5\Desktop\MyCSproject\bin\Debug\net9.0\MyCSproject.exe
+c:\Users\5\Desktop\MyCSproject\bin\Debug\net9.0\MyCSproject.deps.json
+c:\Users\5\Desktop\MyCSproject\bin\Debug\net9.0\MyCSproject.runtimeconfig.json
+c:\Users\5\Desktop\MyCSproject\bin\Debug\net9.0\MyCSproject.dll
+c:\Users\5\Desktop\MyCSproject\bin\Debug\net9.0\MyCSproject.pdb
+c:\Users\5\Desktop\MyCSproject\obj\Debug\net9.0\MyCSproject.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\5\Desktop\MyCSproject\obj\Debug\net9.0\MyCSproject.AssemblyInfoInputs.cache
+c:\Users\5\Desktop\MyCSproject\obj\Debug\net9.0\MyCSproject.AssemblyInfo.cs
+c:\Users\5\Desktop\MyCSproject\obj\Debug\net9.0\MyCSproject.csproj.CoreCompileInputs.cache
+c:\Users\5\Desktop\MyCSproject\obj\Debug\net9.0\MyCSproject.dll
+c:\Users\5\Desktop\MyCSproject\obj\Debug\net9.0\refint\MyCSproject.dll
+c:\Users\5\Desktop\MyCSproject\obj\Debug\net9.0\MyCSproject.pdb
+c:\Users\5\Desktop\MyCSproject\obj\Debug\net9.0\MyCSproject.genruntimeconfig.cache
+c:\Users\5\Desktop\MyCSproject\obj\Debug\net9.0\ref\MyCSproject.dll
